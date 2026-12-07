@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 250" width="330" height="250" role="img" aria-label="The blue window Windows protected your PC: click More info">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .t { font-size: 21px; font-weight: 300; }
+    .s { font-size: 11.5px; }
+    .btn { fill: none; stroke: #ffffff; stroke-width: 1.5; }
+    .hl { fill: none; stroke: #f59e0b; stroke-width: 3; }
+    .badge { fill: #f59e0b; }
+    .badge-t { font-size: 13px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="10" y="8" width="310" height="232" fill="#0a5bb5" filter="url(#sh)"/>
+  <path d="M298 20 l9 9 M307 20 l-9 9" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="26" y="52" class="t">Windows protected your PC</text>
+  <text x="26" y="80" class="s">Microsoft Defender SmartScreen prevented an</text>
+  <text x="26" y="96" class="s">unrecognized app from starting. Running this</text>
+  <text x="26" y="112" class="s">app might put your PC at risk.</text>
+  <text x="26" y="144" class="s" text-decoration="underline" font-weight="600">More info</text>
+  <rect x="18" y="129" width="78" height="22" rx="5" class="hl"/>
+  <circle cx="96" cy="129" r="10" class="badge"/>
+  <text x="96" y="134" class="badge-t" text-anchor="middle">1</text>
+  <rect x="10" y="190" width="310" height="50" fill="#084e9c"/>
+  <rect x="10" y="190" width="310" height="1" fill="#2f73c0"/>
+  <rect x="222" y="202" width="86" height="26" class="btn"/>
+  <text x="265" y="219" class="s" text-anchor="middle">Don't run</text>
+</svg>

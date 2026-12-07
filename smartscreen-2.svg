@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 250" width="330" height="250" role="img" aria-label="After More info: click Run anyway">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .t { font-size: 21px; font-weight: 300; }
+    .s { font-size: 11.5px; }
+    .btn { fill: none; stroke: #ffffff; stroke-width: 1.5; }
+    .hl { fill: none; stroke: #f59e0b; stroke-width: 3; }
+    .badge { fill: #f59e0b; }
+    .badge-t { font-size: 13px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="10" y="8" width="310" height="232" fill="#0a5bb5" filter="url(#sh)"/>
+  <path d="M298 20 l9 9 M307 20 l-9 9" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="26" y="52" class="t">Windows protected your PC</text>
+  <text x="26" y="80" class="s">Microsoft Defender SmartScreen prevented an</text>
+  <text x="26" y="96" class="s">unrecognized app from starting. Running this</text>
+  <text x="26" y="112" class="s">app might put your PC at risk.</text>
+  <text x="26" y="138" class="s">App:</text>
+  <text x="84" y="138" class="s">Tuchka.exe</text>
+  <text x="26" y="156" class="s">Publisher:</text>
+  <text x="84" y="156" class="s">Unknown publisher</text>
+  <rect x="10" y="190" width="310" height="50" fill="#084e9c"/>
+  <rect x="10" y="190" width="310" height="1" fill="#2f73c0"/>
+  <rect x="128" y="202" width="86" height="26" class="btn"/>
+  <text x="171" y="219" class="s" text-anchor="middle" font-weight="600">Run anyway</text>
+  <rect x="222" y="202" width="86" height="26" class="btn"/>
+  <text x="265" y="219" class="s" text-anchor="middle">Don't run</text>
+  <rect x="121" y="195" width="100" height="40" rx="7" class="hl"/>
+  <circle cx="121" cy="195" r="10" class="badge"/>
+  <text x="121" y="200" class="badge-t" text-anchor="middle">2</text>
+</svg>

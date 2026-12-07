@@ -29,6 +29,13 @@
   h2 { font-size:16px; margin:28px 0 8px; }
   ol, ul { margin:0; padding-left:22px; }
   li { margin:4px 0; }
+  ol > li { margin:10px 0; }
+  .pic, .pics img { display:block; max-width:100%; height:auto; margin:10px 0 4px; }
+  .pic { width:100%; max-width:380px; }
+  .pics { display:flex; flex-wrap:wrap; gap:0 10px; }
+  .pics img { flex:1 1 200px; min-width:0; max-width:260px; }
+  .why { display:block; margin-top:6px; padding:8px 12px; border-radius:10px; background:var(--card);
+         border:1px solid var(--line); font-size:14px; color:var(--soft); }
   a { color:var(--blue-dark); }
   footer { color:var(--soft); font-size:13px; margin-top:28px; text-align:center; }
 </style>
@@ -39,8 +46,9 @@
     <img src="icon.png" alt="">
     <h1>Tuchka</h1>
     <p class="lead">A small cloud that keeps your passwords and types them into the browser in one click.</p>
-    <a class="button" href="https://github.com/moskva1988/tuchka-app/releases/latest/download/Tuchka.exe">Download for Windows</a>
-    <p class="small">Tuchka.exe · Windows 10 and 11 · nothing to install</p>
+    <a class="button" href="https://github.com/moskva1988/tuchka-app/releases/latest/download/Tuchka.zip">Download for Windows</a>
+    <p class="small">Tuchka.zip · the program and a sheet “How to start Tuchka” · Windows 10 and 11 · nothing to install</p>
+    <p class="small">Unpack it, then right-click Tuchka.exe → Properties → tick <b>Unblock</b> → OK, and start it.</p>
     <p class="small">Free for private persons. Organisations need a <a href="https://moskva1988.github.io/license/">license</a>.</p>
     <div class="phone" id="phone">
       Tuchka runs on a Windows computer. Open this page there, or send the link to yourself.
@@ -50,8 +58,20 @@
 
   <h2>How to start</h2>
   <ol>
-    <li>Download <b>Tuchka.exe</b> and run it.</li>
-    <li>Create a master password. It opens the vault and cannot be recovered, so remember it.</li>
+    <li><b>Unpack the archive.</b> Right-click <b>Tuchka.zip</b>, choose <b>Extract All…</b>, then <b>Extract</b>.
+      A folder opens with <b>Tuchka.exe</b> and the same instructions as a PDF.</li>
+    <li><b>Unblock, then start</b> (the sure way). Right-click <b>Tuchka.exe</b> and choose <b>Properties</b>.
+      At the bottom of the <b>General</b> tab, tick <b>Unblock</b>, then press <b>OK</b>. Now double-click Tuchka.exe.
+      No Unblock line? Then the file is not blocked: just start it.
+      <img class="pic" src="unblock.svg" width="420" height="352" alt="Properties window of Tuchka.exe: tick Unblock, then OK"></li>
+    <li><b>Or, if a blue window “Windows protected your PC” appears:</b> click <b>More info</b>, then <b>Run anyway</b>.
+      If there is no Run anyway button (this happens on work computers), press <b>Don't run</b> and use step 2.
+      <span class="pics">
+        <img src="smartscreen-1.svg" width="330" height="250" alt="Click More info">
+        <img src="smartscreen-2.svg" width="330" height="250" alt="Click Run anyway">
+      </span>
+      <span class="why">Why: Tuchka is a small free program without a paid publisher certificate, so Windows does not know it yet and asks you to confirm. It asks only once.</span></li>
+    <li><b>Create a master password.</b> It opens your passwords and <b>cannot be recovered if you forget it</b>, so keep it somewhere safe.</li>
     <li>Import the passwords from the CSV file of your browser, or add them by hand.</li>
     <li>On a login page click the floating cloud or press Ctrl+Alt+P: the login and the password are typed in.</li>
   </ol>
@@ -60,7 +80,6 @@
   <ul>
     <li>Works with Chrome, Edge and Firefox.</li>
     <li>The passwords stay on your computer, in one encrypted file. Nothing is sent anywhere.</li>
-    <li>The first time, Windows may say it does not know the program: choose <b>More info</b>, then <b>Run anyway</b>.</li>
   </ul>
 
   <footer>News about new versions: <a href="https://t.me/handyfreeapps">Telegram channel</a> ·

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 352" width="420" height="352" role="img" aria-label="The Properties window of Tuchka.exe: tick Unblock at the bottom of the General tab, then press OK">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #1f1f1f; }
+    .s { font-size: 12px; }
+    .lab { font-size: 12px; fill: #1f1f1f; }
+    .bar { fill: #e4e7ec; }
+    .btn { fill: #fdfdfd; stroke: #b9b9b9; }
+    .hl { fill: none; stroke: #f59e0b; stroke-width: 3; }
+    .badge { fill: #f59e0b; }
+    .badge-t { font-size: 13px; font-weight: 700; fill: #fff; }
+  </style>
+
+  <!-- the window -->
+  <rect x="10" y="8" width="400" height="332" rx="8" fill="#f3f3f3" stroke="#c4c4c4" filter="url(#sh)"/>
+  <!-- title bar -->
+  <rect x="22" y="19" width="14" height="14" rx="3" fill="#3b82f6"/>
+  <text x="44" y="31" class="s">Tuchka.exe Properties</text>
+  <path d="M384 21 l10 10 M394 21 l-10 10" stroke="#444" stroke-width="1.3"/>
+
+  <!-- tabs -->
+  <rect x="20" y="44" width="62" height="24" fill="#ffffff" stroke="#c9c9c9"/>
+  <rect x="21" y="66" width="60" height="4" fill="#ffffff"/>
+  <text x="31" y="61" class="s">General</text>
+  <text x="96" y="61" class="s" fill="#444">Compatibility</text>
+  <text x="186" y="61" class="s" fill="#444">Security</text>
+  <text x="248" y="61" class="s" fill="#444">Details</text>
+
+  <!-- the General tab -->
+  <rect x="20" y="68" width="380" height="226" fill="#ffffff" stroke="#c9c9c9"/>
+  <g transform="translate(34,80)">
+    <path d="M8 22 a7 7 0 0 1 1-14 a9 9 0 0 1 17-2 a7 7 0 0 1 3 16 z" fill="#93c5fd" stroke="#3b82f6" stroke-width="1.5"/>
+  </g>
+  <rect x="80" y="84" width="300" height="22" fill="#fff" stroke="#c9c9c9"/>
+  <text x="87" y="99" class="s">Tuchka.exe</text>
+  <line x1="34" y1="118" x2="386" y2="118" stroke="#dcdcdc"/>
+
+  <text x="34" y="138" class="lab">Type of file:</text>
+  <text x="124" y="138" class="s">Application (.exe)</text>
+  <text x="34" y="160" class="lab">Location:</text>
+  <rect x="124" y="151" width="150" height="10" rx="5" class="bar"/>
+  <text x="34" y="182" class="lab">Size:</text>
+  <rect x="124" y="173" width="90" height="10" rx="5" class="bar"/>
+  <line x1="34" y1="196" x2="386" y2="196" stroke="#dcdcdc"/>
+
+  <text x="34" y="216" class="lab">Attributes:</text>
+  <rect x="124" y="206" width="12" height="12" fill="#fff" stroke="#8a8a8a"/>
+  <text x="142" y="216" class="s">Read-only</text>
+  <rect x="210" y="206" width="12" height="12" fill="#fff" stroke="#8a8a8a"/>
+  <text x="228" y="216" class="s">Hidden</text>
+  <rect x="300" y="203" width="80" height="20" rx="3" class="btn"/>
+  <text x="340" y="217" class="s" text-anchor="middle">Advanced...</text>
+
+  <!-- the Security line -->
+  <text x="34" y="244" class="lab">Security:</text>
+  <text x="124" y="244" class="s">This file came from another</text>
+  <text x="124" y="258" class="s">computer and might be</text>
+  <text x="124" y="272" class="s">blocked to help protect this</text>
+  <text x="124" y="286" class="s">computer.</text>
+  <rect x="314" y="234" width="13" height="13" rx="2" fill="#2563eb" stroke="#2563eb"/>
+  <path d="M316.5 240.5 l3 3 l5.5 -6" fill="none" stroke="#fff" stroke-width="1.8"/>
+  <text x="333" y="245" class="s" font-weight="600">Unblock</text>
+  <rect x="306" y="227" width="84" height="27" rx="6" class="hl"/>
+  <circle cx="306" cy="227" r="10" class="badge"/>
+  <text x="306" y="232" class="badge-t" text-anchor="middle">1</text>
+
+  <!-- buttons -->
+  <rect x="164" y="306" width="72" height="24" rx="4" fill="#fdfdfd" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="200" y="322" class="s" text-anchor="middle">OK</text>
+  <rect x="244" y="306" width="72" height="24" rx="4" class="btn"/>
+  <text x="280" y="322" class="s" text-anchor="middle">Cancel</text>
+  <rect x="324" y="306" width="72" height="24" rx="4" class="btn"/>
+  <text x="360" y="322" class="s" text-anchor="middle" fill="#9a9a9a">Apply</text>
+  <rect x="158" y="300" width="84" height="36" rx="7" class="hl"/>
+  <circle cx="158" cy="300" r="10" class="badge"/>
+  <text x="158" y="305" class="badge-t" text-anchor="middle">2</text>
+</svg>
