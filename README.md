@@ -6,7 +6,7 @@ A small cloud that keeps your passwords and types them into the browser in one c
 
 1. Download `Tuchka.zip` and unpack it (right-click → **Extract All…** → **Extract**). Inside are `Tuchka.exe` and `How to start Tuchka.pdf`; there is nothing to install.
 2. Right-click `Tuchka.exe` → **Properties** → at the bottom of the **General** tab tick **Unblock** → **OK**, then start it. (No Unblock line? Then the file is not blocked: just start it.)
-3. Create a master password. It cannot be recovered, so remember it.
+3. Create a master password. Tuchka saves a recovery letter with a code in `Documents\Tuchka`: with it you can set a new master password if you forget yours. Move this letter to a safe place.
 4. Import the passwords from the CSV file of your browser, or add them by hand.
 5. On a login page click the floating cloud or press Ctrl+Alt+P.
 

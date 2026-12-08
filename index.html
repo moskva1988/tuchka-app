@@ -14,7 +14,31 @@
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text);
          font: 16px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 560px; margin: 0 auto; padding: 32px 16px 48px; }
+  .page { max-width: 592px; margin: 0 auto; padding: 16px 16px 48px; display:grid;
+          grid-template-columns: minmax(0, 1fr); grid-template-areas: "crumbs" "main" "side"; }
+  main { grid-area: main; min-width:0; padding-top: 16px; }
+  .crumbs { grid-area: crumbs; font-size:14px; color:var(--soft); }
+  .crumbs a { display:inline-block; padding:6px 0; }
+  .crumbs .sep { margin:0 6px; }
+  .side { grid-area: side; margin-top: 36px; border-top:1px solid var(--line); padding-top: 24px; }
+  .side-title { font-size:20px; font-weight:700; text-decoration:none; }
+  .side-title:hover { text-decoration:underline; }
+  .side-lead { color:var(--soft); font-size:14px; margin:2px 0 14px; }
+  .side h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); margin:24px 0 10px; }
+  .app { display:flex; gap:12px; align-items:center; background:var(--card); border:1px solid var(--line);
+         border-radius:14px; padding:12px 14px; margin:0 0 10px; color:inherit; text-decoration:none; min-height:56px; }
+  .app:hover { border-color:var(--blue); }
+  .app img { width:40px; height:40px; flex:none; border-radius:10px; margin:0; }
+  .app b { display:block; font-size:16px; }
+  .app span { display:block; color:var(--soft); font-size:14px; line-height:1.4; }
+  .soon { display:inline-block; vertical-align:2px; margin-left:6px; padding:1px 8px; border-radius:999px;
+          border:1px solid var(--line); color:var(--blue-dark); font-size:12px; font-weight:600; font-style:normal; }
+  .side .soon { display:block; width:fit-content; margin:3px 0 4px; }
+  @media (min-width: 900px) {
+    .page { max-width: 900px; grid-template-columns: 260px 560px; column-gap: 48px; justify-content:center;
+            grid-template-areas: "crumbs crumbs" "side main"; }
+    .side { align-self:start; margin-top: 16px; border-top:0; padding-top: 6px; }
+  }
   .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; text-align:center; }
   img { width:96px; height:96px; }
   h1 { font-size:28px; margin:8px 0 4px; }
@@ -41,6 +65,10 @@
 </style>
 </head>
 <body>
+<div class="page">
+<nav class="crumbs" aria-label="You are here">
+  <a href="https://moskva1988.github.io/">Free programs</a><span class="sep">›</span><a href="https://moskva1988.github.io/apps/">For everyone</a><span class="sep">›</span><span aria-current="page">Tuchka</span>
+</nav>
 <main>
   <div class="card">
     <img src="icon.png" alt="">
@@ -71,7 +99,7 @@
         <img src="smartscreen-2.svg" width="330" height="250" alt="Click Run anyway">
       </span>
       <span class="why">Why: Tuchka is a small free program without a paid publisher certificate, so Windows does not know it yet and asks you to confirm. It asks only once.</span></li>
-    <li><b>Create a master password.</b> It opens your passwords and <b>cannot be recovered if you forget it</b>, so keep it somewhere safe.</li>
+    <li><b>Create a master password.</b> It opens your passwords. Tuchka saves a <b>recovery letter</b> with a code in <b>Documents\Tuchka</b>: with it you can set a new master password if you forget yours. Move this letter to a safe place.</li>
     <li>Import the passwords from the CSV file of your browser, or add them by hand.</li>
     <li>On a login page click the floating cloud or press Ctrl+Alt+P: the login and the password are typed in.</li>
   </ol>
@@ -88,6 +116,27 @@
     <a href="https://moskva1988.github.io/support/?app=tuchka">support the author</a> ·
     <a href="https://moskva1988.github.io/license/">license</a></footer>
 </main>
+
+<aside class="side" aria-label="More free programs">
+  <a class="side-title" href="https://moskva1988.github.io/">Free programs</a>
+  <p class="side-lead">Small programs without ads or accounts.</p>
+  <a class="app" href="https://moskva1988.github.io/apps/">
+    <img src="https://moskva1988.github.io/apps.png" alt="" onerror="this.style.visibility='hidden'">
+    <div><b>For everyone</b><span>Everyday tools for a Windows computer.</span></div>
+  </a>
+  <a class="app" href="https://moskva1988.github.io/seafarers/">
+    <img src="https://moskva1988.github.io/seafarers.png" alt="" onerror="this.style.visibility='hidden'">
+    <div><b>For seafarers</b><span>Tools for work on board and ashore.</span></div>
+  </a>
+
+  <h2>Other free programs</h2>
+  <!-- One card per program. To add a program, copy one <a class="app"> block below and change
+       its link, name and text; drop <em class="soon"> once it can be downloaded. -->
+  <a class="app" href="https://moskva1988.github.io/seafarers/">
+    <div><b>Easy Route Planner <em class="soon">Coming soon</em></b><span>Port-to-port distances, ETA, bunker calculation and port information. For seafarers, on Windows and macOS.</span></div>
+  </a>
+</aside>
+</div>
 <script>
   if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
     document.getElementById("phone").style.display = "block";
