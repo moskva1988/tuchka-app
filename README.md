@@ -12,7 +12,8 @@ A small cloud that keeps your passwords and types them into the browser in one c
 
 Free for private persons; organisations need a license — see [LICENSE.txt](LICENSE.txt).
 
-The passwords stay on your computer, in one encrypted file. Nothing is sent anywhere.
+The passwords stay on your computer, in one encrypted file, `Documents\Tuchka\Tuchka.dat`. Nothing is sent anywhere.
+To move to another computer, take this file with you, or use **Export account** and **Import account** in the ☰ menu.
 
 If you start it without unblocking, Windows may show a blue window "Windows protected your PC": click **More info**, then **Run anyway**. Where there is no Run anyway button (often on work computers), press **Don't run** and unblock the file as in step 2. Tuchka is a small free program without a paid publisher certificate, so Windows does not know it yet and asks once.
 
