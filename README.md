@@ -10,7 +10,7 @@ A small cloud that keeps your passwords and types them into the browser in one c
 4. Import the passwords from the CSV file of your browser, or add them by hand.
 5. On a login page click the floating cloud or press Ctrl+Alt+P.
 
-Free for private persons; organisations need a license — see [LICENSE.txt](LICENSE.txt).
+Free for everyone, at home and at work — see [LICENSE.txt](LICENSE.txt).
 
 The passwords stay on your computer, in one encrypted file, `Documents\Tuchka\Tuchka.dat`. Nothing is sent anywhere.
 To move to another computer, take this file with you, or use **Export account** and **Import account** in the ☰ menu.

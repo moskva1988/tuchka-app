@@ -1,6 +1,7 @@
 THIRD-PARTY NOTICES for Tuchka
 
-Tuchka is the work of Safe Sea Solutions and comes under the Tuchka License (LICENSE.txt).
+Tuchka is the work of its author, who publishes it from the GitHub account moskva1988,
+and comes under the Tuchka License (LICENSE.txt).
 It also contains software of other authors. Each part named below stays under its own
 license, and nothing in the Tuchka License limits the rights those licenses give you.
 
@@ -20,8 +21,8 @@ license, and nothing in the Tuchka License limits the rights those licenses give
    authors publish them, as separate library files. You may replace them with your own
    versions and take Tuchka apart as far as needed to debug such changes. Tuchka.exe is a
    self-unpacking file made with PyInstaller, and these libraries lie inside it as separate
-   files. If you need Tuchka in a form where they can be replaced by hand, write to
-   inquiries@safeseasolutions.com and it will be provided.
+   files. If you need Tuchka in a form where they can be replaced by hand, ask at
+   https://github.com/moskva1988/tuchka-app/issues and it will be provided.
 
 3. Python
    Copyright (C) Python Software Foundation. PSF License Agreement (text below).
